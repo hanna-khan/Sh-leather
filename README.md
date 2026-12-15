@@ -1,6 +1,6 @@
-# SH International website
+# SWH International website
 
-Static website for SH International, a cow and sheep leather exporter in Karachi, Pakistan.
+Static website for SWH International, a cow and sheep leather exporter in Karachi, Pakistan.
 
 - No build step: plain HTML, CSS and JavaScript.
 - 3D hide and globe use Three.js; scroll animation uses GSAP and Lenis (all loaded from jsDelivr).

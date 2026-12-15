@@ -1,11 +1,11 @@
 /* =========================================================
-   Export markets globe: dotted land, shipping arcs from Karachi.
+   Export markets globe: dotted land, shipping arcs from Pakistan.
    Edit MARKETS to match the countries you actually ship to.
    ========================================================= */
 import * as THREE from 'three';
 import { LAND } from './land.js';
 
-const ORIGIN = { name: 'Karachi', lat: 24.86, lon: 67.01 };
+const ORIGIN = { name: 'Pakistan', lat: 24.86, lon: 67.01 };
 const MARKETS = {
   italy: { name: 'Italy', lat: 45.5, lon: 11.3 },
   spain: { name: 'Spain', lat: 40.4, lon: -3.7 },
@@ -90,7 +90,7 @@ Object.entries(MARKETS).forEach(([key, m], i) => {
 
 /* html labels */
 const mk = cls => { const el = document.createElement('span'); el.className = 'g-label ' + cls; wrap.appendChild(el); return el; };
-const labHome = mk('is-home'); labHome.textContent = 'Karachi';
+const labHome = mk('is-home'); labHome.textContent = 'Pakistan';
 const labMarket = mk('is-market');
 
 /* rotation + interaction */

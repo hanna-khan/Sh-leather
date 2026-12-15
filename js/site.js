@@ -1,5 +1,5 @@
 /* =========================================================
-   SH International: shared site script
+   SWH International: shared site script
    Change contact details here (and in the HTML pages).
    ========================================================= */
 const CONTACT = { email: 'info@shinternational.pk', whatsapp: '923163035423' };
